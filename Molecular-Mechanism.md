@@ -5,7 +5,7 @@ source: "[[Publications-Corpus]]"
 related: "[[Diagnosis-and-Biomarkers]]"
 tags: [cholesterol-trafficking, membrane-contact-sites, sphingolipids, lysosome]
 created: "2026-08-17"
-timestamp: "2026-08-18T01:34:19Z"
+timestamp: "2026-08-18T01:51:21Z"
 ---
 
 # Molecular Mechanism
@@ -36,4 +36,4 @@ Lipid trafficking failure disrupts autophagy: NPC1-deficient fibroblasts and *Np
 
 None of the mechanisms above depend on which gene is mutated — NPC1 tethers the MCS and forms the membrane-embedded half of the sterol relay; NPC2 is the soluble hand-off partner. Losing either protein collapses the same relay and produces the same downstream lysosomal/ER/autophagy/calcium cascade. This is why [Type-C1](Type-C1) and [Type-C2](Type-C2) converge clinically despite being genetically distinct, and why therapeutics targeting the downstream lipid burden (cyclodextrin, miglustat) work regardless of which gene is mutated (see [Treatment-and-Therapeutics](Treatment-and-Therapeutics)).
 
-See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2), [Treatment-and-Therapeutics](Treatment-and-Therapeutics), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers), [Publications-Corpus](Publications-Corpus)
+See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2), [Animal-and-Cellular-Models](Animal-and-Cellular-Models), [Treatment-and-Therapeutics](Treatment-and-Therapeutics), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers), [Publications-Corpus](Publications-Corpus)

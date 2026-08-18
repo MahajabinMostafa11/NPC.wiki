@@ -7,7 +7,7 @@ related: "[[Type-C1]]"
 mondo: "MONDO:0011873"
 tags: [NPC2, cholesterol-trafficking, lysosomal-storage-disease]
 created: "2026-08-17"
-timestamp: "2026-08-18T01:34:19Z"
+timestamp: "2026-08-18T01:51:21Z"
 ---
 
 # Type C2 (NPC2)
@@ -24,8 +24,12 @@ Niemann-Pick disease, type C2 — the NPC2-gene-caused form of Niemann-Pick type
 
 NPC2 disease is clinically and molecularly the same downstream lesion as NPC1 disease (endolysosomal cholesterol/sphingolipid accumulation, progressive neurodegeneration), but the corpus contains case reports emphasizing that NPC2 patients can present with unusually severe pulmonary involvement — e.g., a reported case of NPC2 disease with severe pulmonary involvement and limited therapeutic options, presenting with exacerbation of chronic lung disease requiring invasive ventilation ("A Niemann-Pick Disease Type C2 with Severe Pulmonary Involvement and Limited Therapeutic Options: A Case Report," 2022). Multiple corpus records place the NPC1:NPC2 case split at roughly 95%:5%.
 
+## Mutation spectrum
+
+NPC2 is far rarer than NPC1, so its mutation spectrum comes from a much smaller literature — the first comprehensive study covered essentially all known NPC2 families identified at the time. See [Genetics-and-Mutation-Spectrum](Genetics-and-Mutation-Spectrum) for the full NPC1 and NPC2 mutation spectra side by side, including why NPC's "Type D" historical name is not a third gene.
+
 ## Relation to Type C1
 
 See [Type-C1](Type-C1) for the NPC1-specific findings and the shared NPC1/NPC2 sterol-relay mechanism.
 
-See also: [Home](Home_NPC), [Type-C1](Type-C1), [Molecular-Mechanism](Molecular-Mechanism), [Treatment-and-Therapeutics](Treatment-and-Therapeutics), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers), [Clinical-Presentation](Clinical-Presentation), [Publications-Corpus](Publications-Corpus)
+See also: [Home](Home_NPC), [Type-C1](Type-C1), [Molecular-Mechanism](Molecular-Mechanism), [Animal-and-Cellular-Models](Animal-and-Cellular-Models), [Genetics-and-Mutation-Spectrum](Genetics-and-Mutation-Spectrum), [Treatment-and-Therapeutics](Treatment-and-Therapeutics), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers), [Clinical-Presentation](Clinical-Presentation), [Publications-Corpus](Publications-Corpus)

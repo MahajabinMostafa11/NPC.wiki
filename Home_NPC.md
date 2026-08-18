@@ -5,7 +5,7 @@ mondo:
   - "MONDO:0009757"  # Type C1 (NPC1)
   - "MONDO:0011873"  # Type C2 (NPC2)
 created: "2026-08-17"
-timestamp: "2026-08-18T01:34:19Z"
+timestamp: "2026-08-18T01:51:21Z"
 ---
 
 # NPC
@@ -27,6 +27,8 @@ Clinically the disease presents as a single syndrome, but it is caused by mutati
 
 ### Topics
 - [Molecular-Mechanism](Molecular-Mechanism) — cholesterol/sphingolipid trafficking, membrane contact sites, the NPC1–NPC2 sterol relay
+- [Animal-and-Cellular-Models](Animal-and-Cellular-Models) — mouse, cat, yeast, zebrafish, *Drosophila*, and patient-derived iPSC systems
+- [Genetics-and-Mutation-Spectrum](Genetics-and-Mutation-Spectrum) — complementation groups, the I1061T allele, the "Type D" founder-mutation case
 - [Treatment-and-Therapeutics](Treatment-and-Therapeutics) — miglustat, cyclodextrin, gene therapy, arimoclomol, N-acetyl-L-leucine
 - [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers) — filipin staining, oxysterol/bile-acid biomarkers, newborn screening, the Suspicion Index
 - [Clinical-Presentation](Clinical-Presentation) — symptom spectrum, natural history, prevalence and under-ascertainment

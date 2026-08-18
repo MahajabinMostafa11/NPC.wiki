@@ -5,7 +5,7 @@ source: "[[Publications-Corpus]]"
 related: "[[Diagnosis-and-Biomarkers]]"
 tags: [treatment, miglustat, cyclodextrin, gene-therapy, clinical-trial]
 created: "2026-08-17"
-timestamp: "2026-08-18T01:34:19Z"
+timestamp: "2026-08-18T01:51:21Z"
 ---
 
 # Treatment and Therapeutics
@@ -38,4 +38,4 @@ A modified amino acid with reported symptomatic and neuroprotective, disease-mod
 
 As of the 2021 corpus record above, NPC had no NPC-specific approved US treatment; by 2024–2025 it had two (arimoclomol, N-acetyl-L-leucine), both most effective started early. That shift is exactly why [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers)'s newborn-screening and Suspicion Index work has gone from an academic diagnostic-delay problem to a treatment-access problem.
 
-See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2), [Molecular-Mechanism](Molecular-Mechanism), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers), [Clinical-Presentation](Clinical-Presentation), [Publications-Corpus](Publications-Corpus)
+See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2), [Molecular-Mechanism](Molecular-Mechanism), [Animal-and-Cellular-Models](Animal-and-Cellular-Models), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers), [Clinical-Presentation](Clinical-Presentation), [Publications-Corpus](Publications-Corpus)

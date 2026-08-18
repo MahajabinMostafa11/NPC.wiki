@@ -5,7 +5,7 @@ source: "[[Publications-Corpus]]"
 related: "[[Treatment-and-Therapeutics]]"
 tags: [diagnosis, biomarkers, filipin, newborn-screening, genetic-testing]
 created: "2026-08-17"
-timestamp: "2026-08-18T01:34:19Z"
+timestamp: "2026-08-18T01:51:21Z"
 ---
 
 # Diagnosis and Biomarkers
@@ -36,4 +36,4 @@ Because NPC's visceral, neurological, and psychiatric signs overlap heavily with
 
 Diagnostic speed has gone from a purely academic concern to a treatment-relevant one: with arimoclomol and N-acetyl-L-leucine now approved therapies (see [Treatment-and-Therapeutics](Treatment-and-Therapeutics)), earlier diagnosis via blood biomarkers and the Suspicion Index directly translates into earlier treatment and better-preserved neurological function.
 
-See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2), [Molecular-Mechanism](Molecular-Mechanism), [Treatment-and-Therapeutics](Treatment-and-Therapeutics), [Clinical-Presentation](Clinical-Presentation), [Publications-Corpus](Publications-Corpus)
+See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2), [Molecular-Mechanism](Molecular-Mechanism), [Genetics-and-Mutation-Spectrum](Genetics-and-Mutation-Spectrum), [Treatment-and-Therapeutics](Treatment-and-Therapeutics), [Clinical-Presentation](Clinical-Presentation), [Publications-Corpus](Publications-Corpus)

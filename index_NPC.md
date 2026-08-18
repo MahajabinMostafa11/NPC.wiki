@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_NPC]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T01:34:19Z"
+timestamp: "2026-08-18T01:51:21Z"
 ---
 
 # Index — NPC
@@ -20,6 +20,8 @@ Catalog of all wiki pages, organized by category.
 
 ## Topics
 - [Molecular-Mechanism](Molecular-Mechanism) — Cholesterol/sphingolipid trafficking, membrane contact sites, the NPC1–NPC2 sterol relay (shared by both subtypes)
+- [Animal-and-Cellular-Models](Animal-and-Cellular-Models) — Mouse, cat, yeast, zebrafish, *Drosophila*, and patient-derived iPSC systems
+- [Genetics-and-Mutation-Spectrum](Genetics-and-Mutation-Spectrum) — Complementation groups, the I1061T allele, the "Type D" founder-mutation case
 - [Treatment-and-Therapeutics](Treatment-and-Therapeutics) — Miglustat, cyclodextrin, gene therapy, arimoclomol, N-acetyl-L-leucine
 - [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers) — Filipin staining, oxysterol/bile-acid biomarkers, newborn screening, the Suspicion Index
 - [Clinical-Presentation](Clinical-Presentation) — Symptom spectrum, natural history, prevalence and under-ascertainment
