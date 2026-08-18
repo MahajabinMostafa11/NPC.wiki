@@ -26,3 +26,9 @@ Chronological record of wiki activity.
 - Read `raw sources/publications_npc.json` (2,460 records); classified by NPC1/NPC2 gene mentions in title+abstract+keywords (711 NPC1-only, 46 NPC2-only, 430 both, 1,273 generic)
 - Created `Publications-Corpus.md` (source-summary), `Type-C1.md` and `Type-C2.md` (entity pages, single `mondo:` each per SCHEMA), grounded in the corpus's highest-cited subtype-specific records
 - Updated `Home_NPC.md` body (overview + Categories) and `index_NPC.md` catalog
+
+## [2026-08-18] lint | Index gap + phantom-edge fix
+- by: Mahajabin Mostafa via claude-code
+- Checked all 9 pages against the lint checklist: no orphans, no dead links visible to a reader, no stale claims, no missing/untyped frontmatter, 0 reciprocity violations (`scripts/wiki-reciprocity.py`, 3 non-special content pages)
+- Fixed index gap: added `Edge-Types` to `index_NPC.md`'s Overview (existed, linked from SCHEMA, but wasn't catalogued)
+- Root-caused SCHEMA_NPC.md's 6 `[[Parent-Page]]`/`[Theory X](Theory-X)`-style syntax examples: all live inside fenced code blocks or inline code spans, so GitHub never rendered them as clickable, but `scripts/kg/wiki-to-jsonld.py`'s link-extraction regexes don't respect code fences/spans and were minting real phantom `extends`/`mentions` edges to nonexistent pages (`Theory-X`, `Page`, `Page-Name`, `Parent-Page`) in the built graph. Fixed at the source: `strip_body()` now blanks fenced code blocks and inline code spans before link extraction, via a new `mask_code()` helper. Rebuilt the KG — those 4 phantom triples are gone (85 base triples vs. 89 before); `graph.jsonld`/`graph-full.ttl` regenerate clean, no SHACL regression, mini-wiki fixture build unchanged (33/36 triples). This is a `scripts/kg/` code fix in the parent repo, not a wiki-content edit — left uncommitted here for the user to commit separately.
