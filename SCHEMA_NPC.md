@@ -1,6 +1,8 @@
 ---
 type: reference
 up: "[[Home_NPC]]"
+created: "2026-08-17"
+timestamp: "2026-08-18T01:02:14Z"
 ---
 
 # Wiki Schema — NPC

@@ -5,12 +5,14 @@ mondo:
   - "MONDO:0009757"  # Type C1 (NPC1)
   - "MONDO:0011873"  # Type C2 (NPC2)
 created: "2026-08-17"
-timestamp: "2026-08-18T01:00:13Z"
+timestamp: "2026-08-18T01:02:14Z"
 ---
 
 # NPC
 
-Welcome to the project wiki. This is an LLM-maintained knowledge base that grows as the project evolves.
+Niemann-Pick disease, type C — a fatal, autosomal-recessive neurovisceral lysosomal storage disorder characterized by defective egress of cholesterol and other lipids from the late endosome/lysosome. This wiki is an LLM-maintained knowledge base grounded in a corpus of NPC literature (see [Publications-Corpus](Publications-Corpus)), tracking the two genetically distinct causes of the disease and their shared and divergent biology.
+
+Clinically the disease presents as a single syndrome, but it is caused by mutations in either of two different genes, each with its own MONDO identifier (see frontmatter): `NPC1` (~95% of cases, [MONDO:0009757](http://purl.obolibrary.org/obo/MONDO_0009757)) and `NPC2` (~5% of cases, [MONDO:0011873](http://purl.obolibrary.org/obo/MONDO_0011873)).
 
 ## Navigation
 
@@ -19,12 +21,12 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 
 ## Categories
 
-<!-- As top-level categories emerge in index_NPC.md, mirror their
-     headers here with 1-3 representative links per category. This is a
-     curated human-facing nav surface, not a comprehensive catalog —
-     leave that to the Index. -->
+### Disease subtypes
+- [Type-C1 (NPC1)](Type-C1) — ~95% of cases; gene, protein, mechanism, structural biology
+- [Type-C2 (NPC2)](Type-C2) — ~5% of cases; gene, protein, mechanism, clinical distinctions
 
-*No categories yet. Add them here as the wiki grows.*
+### Sources
+- [Publications-Corpus](Publications-Corpus) — the 2,460-record literature corpus grounding this wiki
 
 ## Getting Started
 
