@@ -60,6 +60,33 @@ tags: [topic-a, topic-b]
 - Cross-references in body text use `[Display](Page-Name)` format for GitHub wiki compatibility
 - The frontmatter feeds the knowledge graph pipeline for SPARQL queries
 
+## MONDO grounding
+
+Disease pages in this wiki carry a `mondo:` frontmatter field grounding the page in the [MONDO Disease Ontology](https://purl.obolibrary.org/obo/mondo.owl) via `scripts/kg/local-context.jsonld` (`MONDO:` prefix expands to `http://purl.obolibrary.org/obo/MONDO_`; `mondo:` is typed `@id` so values resolve to MONDO IRIs in the built graph, not string literals). IDs must be verified against the [Monarch API](https://api-v3.monarchinitiative.org) (or `https://monarchinitiative.org/OMIM:<id>`) before being written — confirm the id is not deprecated and that its OMIM (or other) cross-reference is exact. Never guess a MONDO id.
+
+**Cardinality depends on what the page represents**:
+- **List**, on a page covering a clinically-unified condition with more than one genetically distinct cause — e.g. `Home_NPC.md`, where Niemann-Pick disease type C is caused by either of two genes (NPC1, NPC2), each with its own MONDO id:
+  ```yaml
+  mondo:
+    - "MONDO:0009757"  # Type C1 (NPC1)
+    - "MONDO:0011873"  # Type C2 (NPC2)
+  ```
+- **Single value**, on a page scoped to one genetically-specific subtype — e.g. a `Type-C1` or `Type-C2` page:
+  ```yaml
+  mondo: "MONDO:0009757"
+  ```
+
+Use a list only when the page's scope genuinely spans multiple MONDO entries. A subtype-scoped page should never carry more than one.
+
+## Timestamps (OKF-conformant)
+
+Every page's frontmatter carries two date fields, both written by `wiki/init-wiki.sh` and updated by hand on manual edits:
+
+- `created:` — `YYYY-MM-DD`, set once, never changed after the page is first written.
+- `timestamp:` — `YYYY-MM-DDTHH:MM:SSZ` (UTC, ISO 8601), the OKF-conformant last-modified field (Google Cloud Open Knowledge Format spec, June 2026). Update this on every substantive edit to the page.
+
+There is no `modified:` field — it has been retired project-wide in favor of `timestamp:`. `scripts/kg/local-context.jsonld` maps `timestamp:` to `dcterms:date` typed as `xsd:dateTime`; do not reintroduce `modified:`.
+
 ## Page types
 
 Most page types (`concept`, `entity`, `synthesis`, etc.) have no required structure beyond the page format. Two query-driven types do, because they exist to capture content that would otherwise be dropped on the floor mid-session.
