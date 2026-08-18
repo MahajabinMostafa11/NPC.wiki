@@ -1,6 +1,11 @@
 ---
 type: index
 up: "[[WIKI-INDEX]]"
+mondo:
+  - "MONDO:0009757"  # Type C1 (NPC1)
+  - "MONDO:0011873"  # Type C2 (NPC2)
+created: "2026-08-17"
+timestamp: "2026-08-18T01:00:13Z"
 ---
 
 # NPC
