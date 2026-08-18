@@ -5,7 +5,7 @@ mondo:
   - "MONDO:0009757"  # Type C1 (NPC1)
   - "MONDO:0011873"  # Type C2 (NPC2)
 created: "2026-08-17"
-timestamp: "2026-08-18T01:02:14Z"
+timestamp: "2026-08-18T01:34:19Z"
 ---
 
 # NPC
@@ -22,8 +22,14 @@ Clinically the disease presents as a single syndrome, but it is caused by mutati
 ## Categories
 
 ### Disease subtypes
-- [Type-C1 (NPC1)](Type-C1) — ~95% of cases; gene, protein, mechanism, structural biology
-- [Type-C2 (NPC2)](Type-C2) — ~5% of cases; gene, protein, mechanism, clinical distinctions
+- [Type-C1 (NPC1)](Type-C1) — ~95% of cases; gene, protein, animal model
+- [Type-C2 (NPC2)](Type-C2) — ~5% of cases; gene, protein, clinical distinctions
+
+### Topics
+- [Molecular-Mechanism](Molecular-Mechanism) — cholesterol/sphingolipid trafficking, membrane contact sites, the NPC1–NPC2 sterol relay
+- [Treatment-and-Therapeutics](Treatment-and-Therapeutics) — miglustat, cyclodextrin, gene therapy, arimoclomol, N-acetyl-L-leucine
+- [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers) — filipin staining, oxysterol/bile-acid biomarkers, newborn screening, the Suspicion Index
+- [Clinical-Presentation](Clinical-Presentation) — symptom spectrum, natural history, prevalence and under-ascertainment
 
 ### Sources
 - [Publications-Corpus](Publications-Corpus) — the 2,460-record literature corpus grounding this wiki

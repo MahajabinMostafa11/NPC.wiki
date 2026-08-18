@@ -3,7 +3,7 @@ type: source-summary
 up: "[[Home_NPC]]"
 tags: [corpus, literature-review, bibliometrics]
 created: "2026-08-17"
-timestamp: "2026-08-18T01:02:14Z"
+timestamp: "2026-08-18T01:34:19Z"
 ---
 
 # Publications Corpus
@@ -20,6 +20,8 @@ Summary of `raw sources/publications_npc.json`, the literature corpus this wiki'
 
 ## How this corpus grounds the wiki
 
-[Type-C1](Type-C1) and [Type-C2](Type-C2) synthesize claims from the highest-cited, subtype-specific records in this corpus (gene identification papers, structural/mechanistic studies, and subtype-distinguishing clinical reports). Every factual claim on those pages traces to a specific record's title/year/journal/DOI here, not to a general impression of the field.
+Six pages synthesize claims from this corpus, each citing specific records by title/year/journal/DOI rather than a general impression of the field: [Type-C1](Type-C1) and [Type-C2](Type-C2) (gene identification, subtype-distinguishing clinical reports), [Molecular-Mechanism](Molecular-Mechanism) (trafficking/structural biology), [Treatment-and-Therapeutics](Treatment-and-Therapeutics) (trials and approvals), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers) (diagnostic tests and screening), and [Clinical-Presentation](Clinical-Presentation) (symptomatology and natural history).
 
-See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2)
+A note on author attribution: this corpus's `authors` field does not reliably preserve true byline order (spot-checks against well-known papers found the recognized lead author listed second or third, or a shared name appearing first across unrelated records — likely a grant/consortium metadata artifact upstream of this file). Wiki pages grounded in this corpus therefore cite by title/journal/year/DOI only and do not assert "X et al." author attributions.
+
+See also: [Home](Home_NPC), [Type-C1](Type-C1), [Type-C2](Type-C2), [Molecular-Mechanism](Molecular-Mechanism), [Treatment-and-Therapeutics](Treatment-and-Therapeutics), [Diagnosis-and-Biomarkers](Diagnosis-and-Biomarkers), [Clinical-Presentation](Clinical-Presentation)
